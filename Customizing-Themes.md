@@ -6,6 +6,8 @@ By loading a secondary style sheet after new.css in your HTML, you can override 
 :root {
 	--nc-font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol";
 	--nc-font-mono: Consolas, monaco, 'Ubuntu Mono', 'Liberation Mono', 'Courier New', Courier, monospace;
+
+	/* Light theme */
 	--nc-tx-1: #000000;
 	--nc-tx-2: #1A1A1A;
 	--nc-bg-1: #FFFFFF;
@@ -16,6 +18,18 @@ By loading a secondary style sheet after new.css in your HTML, you can override 
 	--nc-lk-tx: #FFFFFF;
 	--nc-ac-1: #79FFE1;
 	--nc-ac-tx: #0C4047;
+
+	/* Dark theme */
+	--nc-d-tx-1: #ffffff;
+	--nc-d-tx-2: #eeeeee;
+	--nc-d-bg-1: #000000;
+	--nc-d-bg-2: #111111;
+	--nc-d-bg-3: #222222;
+	--nc-d-lk-1: #3291FF;
+	--nc-d-lk-2: #0070F3;
+	--nc-d-lk-tx: #FFFFFF;
+	--nc-d-ac-1: #7928CA;
+	--nc-d-ac-tx: #FFFFFF;
 }
 ```
 
@@ -34,7 +48,7 @@ By loading a secondary style sheet after new.css in your HTML, you can override 
 - `--nc-ac-1`: Accent background color for `<mark>` and text selection background
 - `--nc-ac-tx`: Text color when accent is used as a background
 
-> Note: the night theme is not currently customizable—support for this will be added in 1.2.0.
+The night theme is the same, just with each instance of `--nc-` replaced with `--nc-d-`.
 
 ## Usage
 1. Create a stylesheet including some or all of the above variables in the `:root`. A good way to start is just copying and pasting the [default theme](#default-theme) into a new CSS file, then editing it. If you omit any variables, they will fall back to the default theme.
